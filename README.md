@@ -40,4 +40,4 @@ Open `index.html` in a web browser. Keep the folders (`css`, `pages`, `js`, `ima
 
 ## Important Note
 
-The report form on the Get Help page is a demonstration only. It does not send or store submitted personal information. For an actual incident, use the official contact channels listed on the website and verify current details through the relevant official organization.
+The report form on the Get Help page is a demonstration only. It does not send or store submitted personal information. For an actual incident, use the official contact channels listed on the website and verify current details through the relevant official organization. 
